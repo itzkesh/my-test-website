@@ -3,7 +3,7 @@
 
     <!-- LOGO -->
     <div class="logo">
-      <h1>ShopSphere</h1>
+      <h1>ShopCare</h1>
     </div>
 
     <!-- SEARCH BAR -->

@@ -20,7 +20,7 @@ const routes = [
   {
     path: '/contact',
     name: 'contact',
-    component: contact 
+    component: contact
 
   },
 
